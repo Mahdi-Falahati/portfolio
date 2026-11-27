@@ -148,6 +148,8 @@
   padding: 2rem 0 2.5rem;
   border-top: 1px solid var(--line);
   color: var(--muted);
+  /* margin: 0 auto; */
+  text-align: center;
   font-size: 0.9rem;
 }
 
